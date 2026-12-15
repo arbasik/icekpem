@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pink Cloud — мой стиль"
+  short_description: "Мобильные интерфейсы в любимом стиле Pink Cloud"
+  default_prompt: "Используй $pink-cloud-style: оформи этот интерфейс в моём стиле Pink Cloud, сохранив его назначение и функции."

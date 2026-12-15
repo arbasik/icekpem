@@ -1,0 +1,53 @@
+/* Pink Cloud: исходный профиль рабочей веб-версии.
+   Шрифты из assets/fonts подключаются через assets/fonts.css в целевом проекте. Gotham Pro не поставляется. */
+:root {
+  --pc-bg: #000000;
+  --pc-header-bg: #000000;
+  --pc-header-backdrop: none;
+  --pc-text: #ffffff;
+  --pc-muted: #8a8a8a;
+  --pc-light: #d9d9d9;
+  --pc-light-alt: #bdbdbd;
+  --pc-ink: #000000;
+  --pc-muted-on-light: #595959;
+  --pc-surface: #141414;
+  --pc-field: #1b1b1b;
+  --pc-line: #262626;
+  --pc-sage: #9dbd98;
+  --pc-green: #6f8f7a;
+  --pc-mauve: #816868;
+  --pc-mint: #a9e0dd;
+  --pc-teal: #35504e;
+  --pc-violet: #6f6881;
+  --pc-pink: #e05aa8;
+  --pc-accent: var(--pc-sage);
+  --pc-font: Montserrat, 'Gotham Pro', system-ui, sans-serif;
+  --pc-display: Raleway, Montserrat, sans-serif;
+  --pc-title-size: 30px;
+  --pc-section-size: 20px;
+  --pc-body-size: 14px;
+  --pc-caption-size: 12px;
+  --pc-input-size: 16px;
+  --pc-body-leading: 1.45;
+  --pc-radius-sm: 6px;
+  --pc-radius: 10px;
+  --pc-radius-media: 12px;
+  --pc-radius-sheet: 22px;
+  --pc-page-padding: 16px;
+  --pc-gap: 8px;
+  --pc-section-gap: 24px;
+  --pc-button-height: 44px;
+  --pc-nav-height: 64px;
+  --pc-nav-bg: #ffffff;
+  --pc-nav-radius: 22px;
+  --pc-nav-edge: 12px;
+  --pc-nav-bottom: 10px;
+  --pc-nav-bubble-size: 54px;
+  --pc-nav-bubble-top: -18px;
+  --pc-nav-bubble-ring: 5px;
+  --pc-nav-add-size: 60px;
+  --pc-nav-add-rise: -30px;
+  --pc-spring-stiffness: 420;
+  --pc-spring-damping: 34;
+  --pc-phone-max-width: 430px;
+}
